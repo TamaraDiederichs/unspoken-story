@@ -1,5 +1,7 @@
 # Unspoken Story
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25047078.svg)](https://doi.org/10.5281/zenodo.25047078)
+
 > **Studentischer Prototyp, kein fertiges Lernspiel.** Das Spiel ist in einem Seminar entstanden und weder vollständig ausgearbeitet noch in der Bildungspraxis erprobt. Es kann getestet, untersucht und weiterentwickelt werden.
 
 Prototyp eines Erkundungsspiels: Die spielende Person betritt den Dachboden ihres Großvaters, findet dort einen Antrag auf Wiedergutmachung und sucht nach Dokumenten, Bildern und Spuren, um zu verstehen, was ihm geschehen ist. Themen sind Holocaust, Flucht, Wiedergutmachung und die individuellen Folgen der Verfolgung.
@@ -34,6 +36,7 @@ Studentischer **Prototyp** aus einem Seminar, kein fertiges oder geprüftes Lern
 ## Spielen und Weiterentwickeln
 
 - **Online ausprobieren:** https://attic-of-remembered-letters.lovable.app/
+- **Archivierte Fassung mit DOI (Zenodo):** https://doi.org/10.5281/zenodo.25047078
 - **Lokal starten:** Node.js installieren, dann `npm install` und `npm run dev`
 - **Weiterentwickeln:** Der Code steht unter MIT-Lizenz und darf frei kopiert, verändert und erweitert werden, zum Beispiel ausgehend von den Ideen des Teams oben.
 
@@ -48,4 +51,4 @@ Dieser Prototyp ist als Open Educational Resource (OER) veröffentlicht.
 
 ### So nennen Sie das Spiel bei Nachnutzung (TULLU)
 
-> „Unspoken Story“ von Michelle Dietrich, Niklas Klein, Laura Petters, Gerrit Tink, Universität Koblenz (Konzeption und Betreuung: Tamara Diederichs, Inka Engel), Lizenz: CC BY 4.0, https://github.com/TamaraDiederichs/unspoken-story
+> „Unspoken Story“ von Michelle Dietrich, Niklas Klein, Laura Petters, Gerrit Tink, Universität Koblenz (Konzeption und Betreuung: Tamara Diederichs, Inka Engel), Lizenz: CC BY 4.0, https://doi.org/10.5281/zenodo.25047078
