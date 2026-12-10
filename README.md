@@ -1,18 +1,22 @@
 # Unspoken Story
 
-Ein Erkundungsspiel: Die spielende Person betritt den Dachboden ihres Großvaters, findet dort einen Antrag auf Wiedergutmachung und sucht nach Dokumenten, Bildern und Spuren, um zu verstehen, was ihm geschehen ist. Themen sind Holocaust, Flucht, Wiedergutmachung und die individuellen Folgen der Verfolgung.
+> **Studentischer Prototyp, kein fertiges Lernspiel.** Das Spiel ist in einem Seminar entstanden und weder vollständig ausgearbeitet noch in der Bildungspraxis erprobt. Es kann getestet, untersucht und weiterentwickelt werden.
 
-## Didaktische Hinweise
+Prototyp eines Erkundungsspiels: Die spielende Person betritt den Dachboden ihres Großvaters, findet dort einen Antrag auf Wiedergutmachung und sucht nach Dokumenten, Bildern und Spuren, um zu verstehen, was ihm geschehen ist. Themen sind Holocaust, Flucht, Wiedergutmachung und die individuellen Folgen der Verfolgung.
+
+## Didaktisches Konzept (Planung des Teams)
+
+Die folgenden Angaben beschreiben, was das Team mit dem Spiel erreichen wollte. Ob der Prototyp diese Ziele erreicht, ist noch nicht erprobt.
 
 | | |
 |---|---|
-| **Zielgruppe** | Junge Erwachsene und Erwachsene ab ca. 16 Jahren, besonders Jugendliche und Schüler:innen |
-| **Lernziele** | Verständnis dafür entwickeln, was Verfolgung für einzelne Menschen bedeutete; Fakten und Perspektiven der Opfer kennenlernen; reflektieren, was Wiedergutmachung für Betroffene heißt und was sie für die Spielenden selbst bedeutet (politische Bildung im Sinne Adornos) |
-| **Besonderheiten** | Emotionale Erzählweise, kompaktes Overlay |
+| **Gedachte Zielgruppe** | Junge Erwachsene und Erwachsene ab ca. 16 Jahren, besonders Jugendliche und Schüler:innen |
+| **Angestrebte Lernziele** | Verständnis dafür entwickeln, was Verfolgung für einzelne Menschen bedeutete; Fakten und Perspektiven der Opfer kennenlernen; reflektieren, was Wiedergutmachung für Betroffene heißt und was sie für die Spielenden selbst bedeutet (politische Bildung im Sinne Adornos) |
+| **Konzeptmerkmale** | Emotionale Erzählweise, kompaktes Overlay |
 | **Grundlage** | Th. W. Adorno, *Erziehung nach Auschwitz*; Zeitzeugeninterviews der Touro University Berlin (Interviews selbst nicht Teil dieser Veröffentlichung) |
 | **Dauer** | ca. 15–25 Minuten (geschätzt), zzgl. Nachbesprechung |
 
-**Anregungen zur Nachbereitung:** Welche Fundstücke haben Jakobs Geschichte für Sie greifbar gemacht? Warum schweigen Überlebende oft lange über das Erlebte? Was bedeutet der Antrag auf Wiedergutmachung für Jakob, und was bedeutet er für die nachfolgende Generation?
+**Mögliche Reflexionsfragen (zum Erproben):** Welche Fundstücke haben Jakobs Geschichte für Sie greifbar gemacht? Warum schweigen Überlebende oft lange über das Erlebte? Was bedeutet der Antrag auf Wiedergutmachung für Jakob, und was bedeutet er für die nachfolgende Generation?
 
 **Ideen zur Weiterentwicklung (aus dem Team):** Videosequenzen und Musik, weitere Rätsel, Details und Easter Eggs.
 
@@ -25,16 +29,17 @@ Entstanden im Sommersemester 2026 im Seminar „Erinnern mit Games – Erziehung
 
 ## Status
 
-Studentischer **Prototyp**. Inhalte wurden mit Sorgfalt erarbeitet, ersetzen aber keine fachwissenschaftliche Darstellung. Wir empfehlen, das Spiel in einen begleiteten Lernkontext mit Vor- und Nachbereitung einzubetten.
+Studentischer **Prototyp** aus einem Seminar, kein fertiges oder geprüftes Lernmaterial. Der Prototyp kann unvollständig sein, technische Fehler enthalten und Inhalte vereinfachen; er ersetzt keine fachwissenschaftliche Darstellung. Wer ihn in Lehre oder Bildungsarbeit ausprobieren möchte, sollte ihn vorher selbst durchspielen und in einen begleiteten Rahmen mit Vor- und Nachbereitung einbetten. Rückmeldungen und Weiterentwicklungen sind ausdrücklich willkommen.
 
 ## Spielen und Weiterentwickeln
 
-- **Online spielen:** https://attic-of-remembered-letters.lovable.app/
+- **Online ausprobieren:** https://attic-of-remembered-letters.lovable.app/
 - **Lokal starten:** Node.js installieren, dann `npm install` und `npm run dev`
+- **Weiterentwickeln:** Der Code steht unter MIT-Lizenz und darf frei kopiert, verändert und erweitert werden, zum Beispiel ausgehend von den Ideen des Teams oben.
 
 ## Lizenz
 
-Dieses Spiel ist eine Open Educational Resource (OER).
+Dieser Prototyp ist als Open Educational Resource (OER) veröffentlicht.
 
 - **Inhalte** (Texte, Spielmaterialien, Grafiken der Autor:innen, didaktische Hinweise): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
 - **Programmcode**: [MIT-Lizenz](LICENSE)
